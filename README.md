@@ -462,7 +462,7 @@ Verified by **WebSecScope**
 
 자세한 보안 개선 과정은 아래 문서를 참고
 
-- [Security-Improvements](./docs/security/security-Improvements.md)
+- [Security-Improvements](docs/security/Security-Improvements.md)
 
 ---
 
