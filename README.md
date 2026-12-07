@@ -8,7 +8,7 @@ VitaCore is a vital monitoring project using wearable data.
 
 ## 서비스 시연 영상 (Demo)
 
-[[VitaCore 시연 영상 보기](./VitaCore_demo.mp4)](https://github.com/user-attachments/assets/d2f378bf-737b-4417-8e0b-b0c34fa92dab)
+[[VitaCore 시연 영상 보기](https://github.com/user-attachments/assets/d2f378bf-737b-4417-8e0b-b0c34fa92dab)]
 
 ---
 
