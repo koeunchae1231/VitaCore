@@ -6,6 +6,10 @@ VitaCore is a vital monitoring project using wearable data.
 사용자 인증, 바이탈 데이터 관리, 디바이스 연동, 보안 기능을 직접 구현한    
 교육 및 포트폴리오 프로젝트     
 
+## 서비스 시연 영상 (Demo)
+
+[VitaCore 시연 영상 보기](./VitaCore_demo.mp4)
+
 ---
 
 ## About
